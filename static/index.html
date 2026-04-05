@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Management System</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Student Feedback Management System</h1>
+            <p>Manage and track student course feedback</p>
+        </header>
+
+        <!-- Add Feedback Form -->
+        <section class="form-section">
+            <h2>Add New Feedback</h2>
+            <form id="feedbackForm">
+                <div class="form-group">
+                    <label for="studentName">Student Name*</label>
+                    <input type="text" id="studentName" required placeholder="Enter student name">
+                </div>
+                <div class="form-group">
+                    <label for="courseName">Course Name*</label>
+                    <input type="text" id="courseName" required placeholder="Enter course name">
+                </div>
+                <div class="form-group">
+                    <label for="feedbackText">Feedback*</label>
+                    <textarea id="feedbackText" required placeholder="Enter your feedback" rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="rating">Rating (1-5)*</label>
+                    <div class="rating-container">
+                        <input type="number" id="rating" min="1" max="5" required placeholder="1-5">
+                        <div class="stars" id="starRating">
+                            <span class="star" data-value="1">★</span>
+                            <span class="star" data-value="2">★</span>
+                            <span class="star" data-value="3">★</span>
+                            <span class="star" data-value="4">★</span>
+                            <span class="star" data-value="5">★</span>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Feedback</button>
+            </form>
+            <div id="message" class="message"></div>
+        </section>
+
+        <!-- Feedback List -->
+        <section class="feedback-section">
+            <h2>All Feedback Records</h2>
+            <button onclick="loadFeedback()" class="btn btn-secondary">🔄 Refresh List</button>
+            <div id="feedbackList" class="feedback-list"></div>
+        </section>
+
+        <!-- Edit Modal -->
+        <div id="editModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Edit Feedback</h2>
+                <form id="editForm">
+                    <input type="hidden" id="editId">
+                    <div class="form-group">
+                        <label for="editStudentName">Student Name</label>
+                        <input type="text" id="editStudentName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editCourseName">Course Name</label>
+                        <input type="text" id="editCourseName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editFeedbackText">Feedback</label>
+                        <textarea id="editFeedbackText" required rows="4"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="editRating">Rating (1-5)</label>
+                        <input type="number" id="editRating" min="1" max="5" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Update Feedback</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

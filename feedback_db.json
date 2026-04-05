@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "student_name": "Vikram P",
+    "course_name": "Science",
+    "feedback_text": "Good",
+    "rating": 3,
+    "created_at": "2025-10-14T05:06:48.892998",
+    "updated_at": "2025-10-14T05:07:33.226722"
+  },
+  {
+    "id": 2,
+    "student_name": "vivek",
+    "course_name": "aiml",
+    "feedback_text": "good",
+    "rating": 5,
+    "created_at": "2025-10-14T11:46:40.354027",
+    "updated_at": "2025-10-14T11:46:40.354027"
+  }
+]
