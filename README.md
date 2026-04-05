@@ -78,7 +78,7 @@ Successful Add (201 Created)
 JSON
 {
   "id": 1,
-  "student_name": "Vikram P",
+  "student_name": "Ravi",
   "course_name": "Data Structures",
   "feedback_text": "Excellent course structure and delivery!",
   "rating": 5,
@@ -90,9 +90,6 @@ JSON
 {
   "detail": "Rating must be between 1 and 5"
 }
-👨‍💻 Author
-Vikram P Computer Science Engineering
 
-Dr. Ambedkar Institute of Technology
 
 Note: Keep the terminal running while using the application. Press CTRL+C to stop the server.
